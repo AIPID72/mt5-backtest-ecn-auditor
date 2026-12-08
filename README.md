@@ -44,12 +44,30 @@ Martingale Lot-Ratio:    1.00x (min 0.1, max 0.1) [OK (< 1.35x)]
 Ex-Top-5 @ $7.00/lot:   Net $-13.90 | PF: 0.73
 ```
 
-## Full Browser & Windows Desktop Suite
+## AI Agent Skills (Agensi.io)
+
+Integrate automated MT5 and MQL5 forensic checks into Claude Code / coding agents:
+
+- **Creator Storefront:** [AIPID on Agensi.io](https://www.agensi.io/creators/aipid)
+- **Skill (`$12`):** [MT5 Backtest ECN Auditor](https://www.agensi.io/skills/mt5-backtest-ecn-auditor)
+- **Skill (`$19`):** [MQL5 EA Forensic Auditor](https://www.agensi.io/skills/mql5-ea-forensic-auditor)
+- **Skill (`$9`):** [MT5 Live vs Backtest Slippage Reconciler](https://www.agensi.io/skills/mt5-live-vs-backtest-slippage-reconciler)
+- **Skill (`$0` Free):** [Trading Strategy Overfitting & DSR Validator](https://www.agensi.io/skills/trading-strategy-overfitting-dsr-validator)
+
+## Full Browser & Windows Desktop Suite (Microsoft Store Live `5/5`)
 
 ![MT5/MT4 Backtest & Portfolio Forensics Overview](preview_forensic_score.png)
 
-| Edition | Cost | Key Capabilities | Link |
+- **Free Online Browser Checker:** [MT5 Backtest Checker (`100%` Client-Side)](https://mt5-forensics-tools.pages.dev/mt5-backtest-checker/)
+
+| Windows Offline Utility (by AIPID) | Key Capabilities | Microsoft Store (Live) | Gumroad Free |
 | :--- | :--- | :--- | :--- |
-| **This CLI (`mt5_ecn_audit.py`)** | Free (MIT) | Terminal audit of MT5 Deals HTML, `$7/$8` ECN drag, Breakeven Cost/Lot, Martingale ratio, Ex-Top-5 | Included in this repo |
-| **Free Online Browser Checker** | Free (`€0`) | 100% client-side drag-and-drop MT5/MT4 HTML forensic checker with charts and 6-pillar score | [MT5 Backtest Checker Online](https://mt5-forensics-tools.pages.dev/mt5-backtest-checker/) |
-| **Windows Desktop App (`MT5/MT4 Backtest & Portfolio Forensics`)** | Freemium | Offline desktop suite: 2-20 EA Risk-Parity Portfolio Combiner, 2-Phase Prop Firm Simulator, 5,000-Run Monte Carlo, Live Parity | [Microsoft Store](https://apps.microsoft.com/detail/9P76PR240BHM) / [Gumroad Free](https://aipid.gumroad.com/l/aipid-forensics-free) |
+| **MT5/MT4 Backtest & Portfolio Forensics** | 2-20 EA Risk-Parity Combiner, 2-Phase Prop Simulator, Live Parity, 5,000 Monte Carlo | [Microsoft Store (`9P76PR240BHM`)](https://apps.microsoft.com/detail/9P76PR240BHM) | [Gumroad](https://aipid.gumroad.com/l/aipid-forensics-free) |
+| **MT4/MT5/cTrader Tax FIFO & Prop Payout Ledger** | Chronological FIFO tax lots, ECB/Fed FX 2015-2026, 7-tab CPA `.xlsx` | [Microsoft Store (`9NVSWJXGX051`)](https://apps.microsoft.com/detail/9NVSWJXGX051) | [Gumroad](https://aipid.gumroad.com/l/tradetax-ledger-free) |
+| **PDF Bank Statement to XLSX & QBO Offline** | Native + RapidOCR ONNX bank PDFs to Excel/QBO with `0.00 diff` check | [Microsoft Store (`9P7ZL1J95X1X`)](https://apps.microsoft.com/detail/9P7ZL1J95X1X) | [Gumroad](https://aipid.gumroad.com/l/statement-reconcile-free) |
+| **Futures Backtest & Prop Firm Evaluator** | TradingView/Tradovate/NT8/TopstepX Apex vs Topstep Prop Simulator | [Microsoft Store (`9NP8DQZ70T4V`)](https://apps.microsoft.com/detail/9NP8DQZ70T4V) | [Gumroad](https://aipid.gumroad.com/l/tv-futures-prop-free) |
+| **DemoForge Offline** | Windows click recorder, permanent PII blur, HTML5/GIF/MP4 export | [Microsoft Store (`9P4XTPWSZ0N5`)](https://apps.microsoft.com/detail/9P4XTPWSZ0N5) | [Gumroad](https://aipid.gumroad.com/l/demoforge-offline-free) |
+
+## Recommended GitHub Topics SEO
+
+`agent-skills`, `claude-code`, `metatrader5`, `mql5`, `backtesting`, `quant-trading`, `python`

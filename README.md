@@ -4,6 +4,8 @@ A zero-dependency Python 3.8+ CLI utility that parses MetaTrader 5 Strategy Test
 
 ## Why This Tool Exists
 
+![MT5 Backtest ECN Commission Auditor Demo](assets/demo_mt5_ecn_audit.gif)
+
 Many MT5 backtests (especially custom tick data feeds) are exported with `$0.00` round-turn commissions. A micro-scalper that shows `PF 1.30` at `$0.00` commission often turns negative once standard `$7.00/lot` ECN fees (or `$8.00/lot` at `0.01` micro-lots due to broker per-side rounding) are applied.
 
 This CLI extracts the closed deals table locally and computes:

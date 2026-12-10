@@ -73,3 +73,8 @@ Integrate automated MT5 and MQL5 forensic checks into Claude Code / coding agent
 ## Recommended GitHub Topics SEO
 
 `agent-skills`, `claude-code`, `metatrader5`, `mql5`, `backtesting`, `quant-trading`, `python`
+
+## Feedback, Broken Formats & Ratings
+
+- **Report a broken MT5/MT4 HTML or CSV trade report:** Open a [Broken Format Issue](.github/ISSUE_TEMPLATE/broken_format.md) with the sanitized header row (no account numbers) or a [Feature Request](.github/ISSUE_TEMPLATE/feature_request.md).
+- **Found this useful?** Star this repository so other quants can find it, and if you use the Windows offline utility (**MT5/MT4 Backtest & Portfolio Forensics**), an honest rating on [Microsoft Store (`9P76PR240BHM`)](https://apps.microsoft.com/detail/9P76PR240BHM) helps guide the next release.
